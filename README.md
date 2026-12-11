@@ -2,8 +2,7 @@
 
 End-to-end analysis of retail sales data. PostgreSQL queries answer core business questions about revenue, customers, categories and shopping times, and an interactive dashboard presents the results with filters.
 
-<!-- Add a screenshot of the dashboard here after saving it to docs/dashboard-preview.png:
-![Dashboard preview](docs/dashboard-preview.png) -->
+**Live dashboard:** [View the dashboard](https://shantanu-sharma-dev.github.io/retail-sales-sql-dashboard/Retail_Sales_Dashboard.html)
 
 ## Project Overview
 
@@ -39,8 +38,8 @@ The file `Retail__Sales_raw_data.csv` has 2,000 rows and 11 columns.
 ## Tools Used
 
 - **PostgreSQL** for the database, cleaning and analysis queries
-- **Python (pandas)** for data checks and dashboard calculations
-- **HTML, JavaScript and Chart.js** for the interactive dashboard
+- **Power BI** for Dashboard
+- **MsExcel** for Data analysis
 
 ## Business Questions Answered with SQL
 
@@ -61,14 +60,10 @@ The queries in `retail_sales_analysis.sql` cover:
 
 ## Dashboard
 
-The file `dashboard/retail_sales_dashboard.html` is a single-page interactive dashboard.
-
 - **Filters:** year, category, gender and age group, with a reset button
 - **Summary numbers:** revenue, gross profit, profit margin, orders, average order value and customers
 - **Charts:** monthly revenue (2022 vs 2023), revenue and profit by category, revenue by hour of day, and revenue by customer age group
 - **Key findings:** recalculated automatically for the selected filters
-
-To view it, download the file and open it in a web browser. It needs an internet connection to load the chart library and font.
 
 ## Key Findings
 
@@ -87,7 +82,6 @@ Based on the 1,997 transactions that have sale values:
 2. Run the `CREATE TABLE` statement at the top of `retail_sales_analysis.sql`.
 3. Import `Retail__Sales_raw_data.csv` into the `retail_sales` table, using the header row. The table column is named `quantity`, while the CSV header is spelled `quantiy`.
 4. Run the remaining queries in the SQL file one at a time.
-5. Open `dashboard/retail_sales_dashboard.html` in a browser.
 
 ## Repository Structure
 
